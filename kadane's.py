@@ -1,3 +1,6 @@
+# this is how we use kadanealgo in 2d form and find the max number
+
+
 import sys
 matrix = [[3,8,9,1,3],[-4,-1,1,7,-6],[-2,-3,8,1,-1]]
 
@@ -33,4 +36,5 @@ for i in range(m):
             temp[k] += matrix[k][j]
         ans = max(ans, kadanealgo(temp))
 
+print(ans)
 print(ans)
