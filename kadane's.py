@@ -37,3 +37,4 @@ for i in range(m):
         ans = max(ans, kadanealgo(temp))
 
 print(ans)
+print(ans)
