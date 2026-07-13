@@ -33,7 +33,6 @@ def solve(givenum, target):
 
     return -1
 
-
 # Example
 givenum = [2, 1, 7, 4, 9]
 print(solve(givenum, 10))   # Output: indices of numbers that sum to 10
