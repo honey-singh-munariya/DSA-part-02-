@@ -28,12 +28,5 @@ def dnfalgorithm(givennum):
 givennum = [0,1,2,0,2,1,0,2,1]
 print(dnfalgorithm(givennum))
 
-# this is how we use the dnf algorithum in our python programming. 
-
-
-
-
-
-
-
+# this is how we use the dnf algorithum in our python programming.
 
